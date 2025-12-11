@@ -1,0 +1,17 @@
+[project]
+name = "gentle-port-scanner"
+version = "0.1.0"
+description = "A gentle, stateful port scanner for fragile IoT devices"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+gentle-scan = "gentle_port_scanner.scanner:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gentle_port_scanner"]
